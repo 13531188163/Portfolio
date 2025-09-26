@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我 - 个人作品集</title>
+    <!-- Bootstrap 5.0.2 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="lang.js" defer></script>
+    <script src="theme.js" defer></script>
+</head>
+
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" data-lang="nav_brand">我的作品集</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" data-lang="nav_home">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about" data-lang="nav_about">关于我</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#services" data-lang="nav_services">服务</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#portfolio" data-lang="nav_portfolio">作品</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html" data-lang="nav_contact">联系</a>
+                    </li>
+                    <li class="nav-item">
+                        <div class="theme-switcher">
+                            <button class="theme-btn" id="themeToggle" title="切换主题">
+                                <i class="bi bi-sun-fill" id="themeIcon"></i>
+                            </button>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="language-switcher">
+                            <button class="lang-btn active" data-lang="zh">中文</button>
+                            <button class="lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 联系页面内容 -->
+    <section class="contact-page py-5">
+        <div class="container py-5">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold" data-lang="contact_title">联系我</h1>
+                    <p class="lead" data-lang="contact_subtitle">请填写以下表单，我会尽快与您联系</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="contact-form">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="firstName" class="form-label" data-lang="contact_firstname">名字 *</label>
+                                        <input type="text" class="form-control" id="firstName" name="firstName" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="lastName" class="form-label" data-lang="contact_lastname">姓氏 *</label>
+                                        <input type="text" class="form-control" id="lastName" name="lastName" required>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label" data-lang="contact_email">邮箱 *</label>
+                                        <input type="email" class="form-control" id="email" name="email" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label" data-lang="contact_phone">电话</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone">
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="company" class="form-label" data-lang="contact_company">公司/组织</label>
+                                    <input type="text" class="form-control" id="company" name="company">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label" data-lang="contact_subject">主题 *</label>
+                                    <select class="form-select" id="subject" name="subject" required>
+                                        <option value="" data-lang="contact_select">请选择...</option>
+                                        <option value="project" data-lang="contact_project">项目合作</option>
+                                        <option value="inquiry" data-lang="contact_inquiry">咨询服务</option>
+                                        <option value="feedback" data-lang="contact_feedback">意见反馈</option>
+                                        <option value="other" data-lang="contact_other">其他</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="message" class="form-label" data-lang="contact_message">您的观点和需求 *</label>
+                                    <textarea class="form-control" id="message" name="message" rows="6" placeholder="请详细描述您的想法、需求或问题..." data-lang-placeholder="contact_message_placeholder" required></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="expectations" class="form-label" data-lang="contact_expectations">期望的结果</label>
+                                    <textarea class="form-control" id="expectations" name="expectations" rows="3" placeholder="您希望从这次合作中获得什么？" data-lang-placeholder="contact_expectations_placeholder"></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="budget" class="form-label" data-lang="contact_budget">预算范围（可选）</label>
+                                    <select class="form-select" id="budget" name="budget">
+                                        <option value="" data-lang="contact_select">请选择...</option>
+                                        <option value="low" data-lang="contact_budget_low">5000元以下</option>
+                                        <option value="medium" data-lang="contact_budget_medium">5000-20000元</option>
+                                        <option value="high" data-lang="contact_budget_high">20000-50000元</option>
+                                        <option value="very-high" data-lang="contact_budget_very_high">50000元以上</option>
+                                        <option value="not-sure" data-lang="contact_budget_not_sure">暂不确定</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="timeline" class="form-label" data-lang="contact_timeline">项目时间线（可选）</label>
+                                    <select class="form-select" id="timeline" name="timeline">
+                                        <option value="" data-lang="contact_select">请选择...</option>
+                                        <option value="urgent" data-lang="contact_timeline_urgent">1个月内</option>
+                                        <option value="short" data-lang="contact_timeline_short">1-3个月</option>
+                                        <option value="medium" data-lang="contact_timeline_medium">3-6个月</option>
+                                        <option value="long" data-lang="contact_timeline_long">6个月以上</option>
+                                        <option value="flexible" data-lang="contact_timeline_flexible">时间灵活</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="newsletter" name="newsletter">
+                                    <label class="form-check-label" for="newsletter" data-lang="contact_newsletter">订阅我的 newsletter，获取最新资讯</label>
+                                </div>
+
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg" data-lang="contact_submit">提交信息</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="card mt-4 shadow">
+                        <div class="card-body">
+                            <h3 class="card-title" data-lang="contact_info_title">联系信息</h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="bi bi-envelope-fill text-primary me-2"></i> example@email.com</li>
+                                        <li class="mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i> 123-456-7890</li>
+                                        <li class="mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i> <span data-lang="contact_address">某某市某某区某某路123号</span></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="social-links">
+                                        <a href="#" class="social-btn btn btn-primary me-2 mb-2" data-social="wechat">
+                                            <i class="bi bi-wechat"></i> <span data-lang="contact_wechat">微信</span>
+                                        </a>
+                                        <a href="#" class="social-btn btn btn-primary me-2 mb-2" data-social="weibo">
+                                            <i class="bi bi-twitter"></i> <span data-lang="contact_weibo">微博</span>
+                                        </a>
+                                        <a href="#" class="social-btn btn btn-primary me-2 mb-2" data-social="linkedin">
+                                            <i class="bi bi-linkedin"></i> LinkedIn
+                                        </a>
+                                        <a href="#" class="social-btn btn btn-primary mb-2" data-social="github">
+                                            <i class="bi bi-github"></i> GitHub
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 微信二维码模态框 -->
+    <div class="modal fade" id="wechatModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" data-lang="contact_wechat_title">我的微信</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p data-lang="contact_wechat_scan">扫码添加我的微信</p>
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=200&h=200&fit=crop" alt="微信二维码" class="img-fluid qr-code">
+                    <p class="mt-2" data-lang="contact_wechat_id">微信号: wechat123</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 微博链接模态框 -->
+    <div class="modal fade" id="weiboModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">我的微博</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p>欢迎关注我的微博</p>
+                    <div class="social-icon mb-3">
+                        <i class="bi bi-twitter fs-1 text-primary"></i>
+                    </div>
+                    <p>微博链接: <a href="https://weibo.com/username" target="_blank">https://weibo.com/username</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LinkedIn链接模态框 -->
+    <div class="modal fade" id="linkedinModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">我的LinkedIn</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p>欢迎连接我的LinkedIn</p>
+                    <div class="social-icon mb-3">
+                        <i class="bi bi-linkedin fs-1 text-primary"></i>
+                    </div>
+                    <p>LinkedIn链接: <a href="https://linkedin.com/in/username" target="_blank">https://linkedin.com/in/username</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GitHub链接模态框 -->
+    <div class="modal fade" id="githubModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">我的GitHub</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p>欢迎查看我的GitHub项目</p>
+                    <div class="social-icon mb-3">
+                        <i class="bi bi-github fs-1"></i>
+                    </div>
+                    <p>GitHub链接: <a href="https://github.com/username" target="_blank">https://github.com/username</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0" data-lang="footer_text">&copy; 2025 我的作品集. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.0.2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
